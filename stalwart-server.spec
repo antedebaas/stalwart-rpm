@@ -1,6 +1,6 @@
 Name:           stalwart-server
 %global app_name stalwart
-Version:        1.0.3
+Version:        1.2.4
 Release:        1%{?dist}
 Summary:        All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).
 
@@ -76,6 +76,7 @@ ExcludeArch:    i686 s390 %{power64}
 %global debug_package %{nil}
 
 Requires:       glibc
+Obsoletes:       stalwart
 
 %description
 All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).
@@ -172,6 +173,9 @@ fi
 %doc %{_docdir}/%{app_name}/%{app_name}.foundationdb.json
 
 %changelog
+* Sat Nov 7 2026 Ante de Baas <antedebaas@users.github.com> - 1.2.4-1
+- Updated to v1.2.4 release
+
 * Sat Nov 7 2026 Ante de Baas <antedebaas@users.github.com> - 1.0.3-1
 - Updated to v1.0.3 release
 - Enable all storage/backend features (sqlite, postgres, mysql, rocks, s3, redis, azure, nats, enterprise, kafka, zenoh); foundationdb conditionally enabled (requires foundationdb-devel)
