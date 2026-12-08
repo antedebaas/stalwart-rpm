@@ -1,5 +1,5 @@
 Name:           stalwart-cli
-Version:        1.0.14
+Version:        2.0.1
 Release:        1%{?dist}
 Summary:        Command line tool for administering Stalwart Mail Server over JMAP API
 
@@ -62,6 +62,9 @@ install -D -m 755 %{_builddir}/cli-%{version}/target/release/%{name} %{buildroot
 %doc README.md CHANGELOG.md
 
 %changelog
+* Tue Dec 8 2026 Ante de Baas <antedebaas@users.github.com> - 2.0.1-1
+- bump to 2.0.1
+
 * Sat Nov 7 2026 Ante de Baas <antedebaas@users.github.com> - 1.0.14-1
 - `apply --progress` help text now mentions upsert and reconcile batch progress reporting
 

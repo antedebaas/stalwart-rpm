@@ -1,6 +1,6 @@
 Name:           stalwart-vandelay
 %global app_name vandelay
-Version:        1.0.14
+Version:        2.0.1
 Release:        1%{?dist}
 Summary:        Vandelay: the JMAP importer-exporter (and backup tool)
 
@@ -64,6 +64,9 @@ install -D -m 755 %{_builddir}/%{app_name}-%{version}/target/release/%{app_name}
 %doc README.md CHANGELOG.md
 
 %changelog
+* Tue Dec 8 2026 Ante de Baas <antedebaas@users.github.com> - 2.0.1-1
+- bump to 2.0.1
+
 * Sat Nov 7 2026 Ante de Baas <antedebaas@users.github.com> - 1.0.14-1
 - Static Dockerfile static build, HTTP request timeouts on all protocols, Google Takeout Brazilian label mapping and duplicate contact fixes
 

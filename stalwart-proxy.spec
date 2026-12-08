@@ -1,5 +1,5 @@
 Name:           stalwart-proxy
-Version:        1.0.5
+Version:        2.0.0
 Release:        1%{?dist}
 Summary:        Multi-protocol e-mail migration proxy
 
@@ -142,7 +142,10 @@ exit 0
 %license LICENSES/*
 %doc README.md CHANGELOG.md
 
-%changelog
+%changelog%changelog
+* Tue Dec 8 2026 Ante de Baas <antedebaas@users.github.com> - 2.0.0-1
+- bump to 2.0.0
+
 * Sat Nov 7 2026 Ante de Baas <antedebaas@users.github.com> - 1.0.5-1
 - Replaced base64 with encodify, honored HTTP route fallbacks, improved login
 delay resolution via cache invalidate endpoints, and fixed sample config

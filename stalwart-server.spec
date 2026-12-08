@@ -173,7 +173,7 @@ fi
 %doc %{_docdir}/%{app_name}/%{app_name}.foundationdb.json
 
 %changelog
-* Sat Nov 7 2026 Ante de Baas <antedebaas@users.github.com> - 1.2.4-1
+* Tue Dec 8 2026 Ante de Baas <antedebaas@users.github.com> - 1.2.4-1
 - Updated to v1.2.4 release
 
 * Sat Nov 7 2026 Ante de Baas <antedebaas@users.github.com> - 1.0.3-1

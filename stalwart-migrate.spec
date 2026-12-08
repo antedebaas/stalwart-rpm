@@ -1,5 +1,5 @@
 Name:           stalwart-migrate
-Version:        1.0.6
+Version:        1.1.0
 Release:        1%{?dist}
 Summary:        Stalwart v1.0.6 migration tool
 
@@ -100,7 +100,10 @@ install -D -m 644 -t %{buildroot}%{_docdir}/%{name}/LICENSES LICENSES/*
 %doc %{_docdir}/%{name}/CHANGELOG.md
 %doc %{_docdir}/%{name}/LICENSES/*
 
-%changelog
+%changelog%changelog
+* Tue Dec 8 2026 Ante de Baas <antedebaas@users.github.com> - 1.1.0-1
+- bump to 1.1.0
+
 * Sat Nov 7 2026 Ante de Baas <antedebaas@users.github.com> - 1.0.6-1
 - Updated to v1.0.6 release
 - Enable all storage/backend features (rocks, postgres, mysql, sqlite, s3, azure, redis, enterprise); foundationdb conditionally enabled (requires foundationdb-devel)
