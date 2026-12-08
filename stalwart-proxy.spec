@@ -142,7 +142,7 @@ exit 0
 %license LICENSES/*
 %doc README.md CHANGELOG.md
 
-%changelog%changelog
+%changelog
 * Tue Dec 8 2026 Ante de Baas <antedebaas@users.github.com> - 2.0.0-1
 - bump to 2.0.0
 

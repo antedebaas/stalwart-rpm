@@ -100,7 +100,7 @@ install -D -m 644 -t %{buildroot}%{_docdir}/%{name}/LICENSES LICENSES/*
 %doc %{_docdir}/%{name}/CHANGELOG.md
 %doc %{_docdir}/%{name}/LICENSES/*
 
-%changelog%changelog
+%changelog
 * Tue Dec 8 2026 Ante de Baas <antedebaas@users.github.com> - 1.1.0-1
 - bump to 1.1.0
 
