@@ -1,6 +1,6 @@
 Name:           stalwart-server
 %global app_name stalwart
-Version:        1.2.4
+Version:        1.4.0
 Release:        1%{?dist}
 Summary:        All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).
 
@@ -173,6 +173,9 @@ fi
 %doc %{_docdir}/%{app_name}/%{app_name}.foundationdb.json
 
 %changelog
+* Wed Dec 30 2026 Ante de Baas <antedebaas@users.github.com> - 1.4.0-1
+- Updated to v1.4.0 release
+
 * Tue Dec 8 2026 Ante de Baas <antedebaas@users.github.com> - 1.2.4-1
 - Updated to v1.2.4 release
 

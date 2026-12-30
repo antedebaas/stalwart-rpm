@@ -1,5 +1,5 @@
 Name:           stalwart-cli
-Version:        2.0.1
+Version:        2.0.2
 Release:        1%{?dist}
 Summary:        Command line tool for administering Stalwart Mail Server over JMAP API
 
@@ -62,6 +62,9 @@ install -D -m 755 %{_builddir}/cli-%{version}/target/release/%{name} %{buildroot
 %doc README.md CHANGELOG.md
 
 %changelog
+* Wed Dec 30 2026 Ante de Baas <antedebaas@users.github.com> - 2.0.2-1
+- Updated to v2.0.2 release
+
 * Tue Dec 8 2026 Ante de Baas <antedebaas@users.github.com> - 2.0.1-1
 - bump to 2.0.1
 

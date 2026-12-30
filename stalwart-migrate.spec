@@ -1,7 +1,7 @@
 Name:           stalwart-migrate
-Version:        1.1.0
+Version:        1.2.0
 Release:        1%{?dist}
-Summary:        Stalwart v1.0.6 migration tool
+Summary:        Stalwart migration tool
 
 License:        AGPL-3.0-only OR LicenseRef-SEL
 URL:            https://github.com/stalwartlabs/stalwart-migrate
@@ -101,6 +101,9 @@ install -D -m 644 -t %{buildroot}%{_docdir}/%{name}/LICENSES LICENSES/*
 %doc %{_docdir}/%{name}/LICENSES/*
 
 %changelog
+* Wed Dec 30 2026 Ante de Baas <antedebaas@users.github.com> - 1.2.0-1
+- Updated to v1.2.0 release
+
 * Tue Dec 8 2026 Ante de Baas <antedebaas@users.github.com> - 1.1.0-1
 - bump to 1.1.0
 
